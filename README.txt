@@ -1,0 +1,2 @@
+Bridge Bidding Trainer v1.8 PWA
+GitHub Pages: 새 공개 저장소를 만들고 이 폴더 안의 파일을 저장소 최상위에 업로드합니다. Settings > Pages > Deploy from a branch > main / (root) > Save. 표시되는 HTTPS 주소를 Safari에서 열고 공유 > 홈 화면에 추가를 선택합니다. 최초 온라인 접속 후 오프라인 사용 가능 표시를 확인하세요. 오답은 기기 및 브라우저별 localStorage에 저장됩니다. 기존 로컬 HTML 기록은 자동 이전되지 않습니다. PC 테스트: 이 폴더에서 python -m http.server 8000 실행 후 http://localhost:8000 접속. 다른 기기에서 설치하려면 HTTPS 배포가 필요합니다.
